@@ -1,0 +1,73 @@
+HIKPILOT 0.1   |   @OS@   |   START HERE
+=========================================
+
+Control Hik-Connect on Fire TV with your remote. The computer is only
+needed for setup. HikPilot has no launcher icon.
+
+Before you start
+Use your own Fire TV on a trusted home network. Connect the computer
+to the same network. Have Hik-Connect installed on Fire TV already.
+This ZIP does not include Hik-Connect. It only supports the Android
+package com.connect.enduser. Tested on Fire OS 7.7.1.3, model AFTKA.
+Requires Android API 26 or later. This APK does not run on Vega OS.
+
+1. Prepare your Fire TV
+   Open Settings > My Fire TV (or Device) > About > Network.
+   Write down the IP address, for example 192.168.1.25.
+   Return to My Fire TV > Developer Options. Turn on ADB Debugging.
+   If Developer Options is hidden, open About, highlight the device name
+   and press Select seven times. Press Back and look again.
+   Leave Fire TV awake. No router changes or port forwarding are needed.
+
+2. Prepare your computer
+@PREP@
+
+3. Start the installer
+@RUN@
+   Choose 1. Enter the TV's IP address without a port and press Enter.
+   Watch the TV for "Allow USB debugging?" even when using Wi-Fi.
+   Approve only the request you just started. Check the displayed device.
+   Type y and press Enter to install. Read the accessibility notice.
+   Type y again to enable remote control if you trust the application.
+   This service can receive key and window events, draw an overlay and
+   perform gestures. HikPilot requests no internet or window content access.
+   Pressing Enter alone at a confirmation means No.
+
+4. Try the remote
+   Turn ADB Debugging off. Press Home and open Hik-Connect again.
+   Press an arrow. Look for a turquoise circle. Press OK to tap.
+   Hold an arrow to accelerate. Hold at the top or bottom to scroll.
+   For other cameras, line up with the thumbnails and hold Left or Right
+   at the edge. Use Menu to restore the pointer or Play/Pause to toggle it.
+   See GUIDE.md for all buttons and the test checklist.
+
+5. Optional smaller camera cards
+   In Hik-Connect open Device. Select the three-line icon at the right of
+   the device tabs. In Select Group choose Switch to Small Card.
+   A first click may dismiss a hint. If you see Switch to Large Card,
+   small cards are already selected. Use that option to undo the change.
+   Card sizes can vary. This option may be absent in other versions.
+   HikPilot requests landscape while active and uses the current screen
+   bounds for the pointer. It leaves Fire TV resolution and DPI unchanged.
+   It cannot repair stretched camera feeds or multi-camera playback crashes.
+   Test with one thumbnail first. Play on a recorder can open every camera.
+
+Troubleshooting
+   No connection? Check the TV address and ADB switch. Avoid guest Wi-Fi.
+   Accept the TV prompt, then run the installer again if needed.
+   Missing compatible Hik-Connect? Check the installed app on the TV.
+   No pointer? Press Home, reopen Hik-Connect and press Menu. Check
+   Settings > Accessibility for HikPilot if available. If permission was
+   denied, rerun setup and review the activation prompt. If Fire OS blocks
+   activation, stop and report the model and OS version.
+   If the pointer is stuck after typing, press Menu or Play/Pause.
+   No video? Test a single camera in Hik-Connect. HikPilot only controls
+   navigation. It does not change recorder settings or account access.
+
+Remove HikPilot
+   Repeat steps 1 and 3, choose 2 and confirm the device. This removes
+   HikPilot only. Turn ADB Debugging off again, including after errors.
+
+Official setup references
+   https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device
+   https://developer.android.com/tools/releases/platform-tools

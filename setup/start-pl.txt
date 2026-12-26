@@ -1,0 +1,65 @@
+HIKPILOT 0.1   |   @OS@   |   ZACZNIJ TUTAJ
+==========================================
+
+Komputer będzie potrzebny tylko do instalacji. HikPilot nie ma własnej
+ikony. Zainstaluj wcześniej Hik-Connect na Fire TV. Obsługiwany jest pakiet
+com.connect.enduser. Wymagany Android API 26 lub nowszy. Vega OS nie działa
+z tym APK. Testowano na Fire TV AFTKA z Fire OS 7.7.1.3.
+
+1. Przygotuj Fire TV
+   Połącz komputer i Fire TV z tą samą zaufaną siecią domową.
+   Otwórz Settings > My Fire TV (lub Device) > About > Network.
+   Zapisz adres IP, np. 192.168.1.25. Wróć do My Fire TV.
+   W Developer Options włącz ADB Debugging. Jeśli nie widzisz tej opcji,
+   wejdź w About, zaznacz nazwę urządzenia i naciśnij OK siedem razy.
+   Naciśnij Wstecz. Zostaw Fire TV włączony. Nie zmieniaj routera.
+
+2. Przygotuj komputer
+@PREP@
+
+3. Uruchom instalator
+@RUN@
+   Wybierz 1 i wpisz adres IP bez portu. Naciśnij Enter. Spójrz na TV.
+   Pytanie "Allow USB debugging?" może pojawić się również przez Wi-Fi.
+   Zatwierdź wyłącznie połączenie rozpoczęte przez siebie.
+   Sprawdź model i adres TV. Wpisz y i naciśnij Enter, aby zainstalować.
+   Przeczytaj opis uprawnień. Drugie y włącza usługę dostępności.
+   Usługa odbiera zdarzenia klawiszy i okien, rysuje nakładkę i wykonuje
+   gesty. Nie żąda dostępu do internetu ani odczytu treści okien.
+   Przy pytaniach o zgodę sam Enter oznacza odmowę.
+
+4. Wypróbuj pilota
+   Wyłącz ADB Debugging, naciśnij Home i otwórz Hik-Connect.
+   Naciśnij strzałkę. Turkusowe kółko to kursor. OK wykonuje kliknięcie.
+   Przytrzymaj strzałkę, żeby przyspieszyć. Przy górnej i dolnej krawędzi
+   przewijasz ekran. Na wysokości miniaturek użyj lewej i prawej krawędzi.
+   Menu przywraca kursor. Play/Pauza zmienia tryb. Pełna lista klawiszy
+   jest w INSTRUKCJA.md. Możesz otworzyć ten plik w edytorze tekstu.
+
+5. Mniejsze karty kamer (opcjonalnie)
+   W zakładce Device wybierz ikonę trzech kresek po prawej stronie.
+   W Select Group wybierz Switch to Small Card. Pierwsze kliknięcie może
+   zamknąć podpowiedź. Switch to Large Card przywraca duże karty.
+   Dostępność opcji i wielkość kart mogą się różnić między wersjami.
+   HikPilot wymusza poziom podczas pracy nakładki. Kursor dopasowuje się
+   do ekranu. Rozdzielczość i DPI pozostają bez zmian. Zacznij od jednej
+   kamery. Play przy rejestratorze może otworzyć wszystkie kanały naraz.
+   HikPilot nie naprawia zniekształceń ani awarii odtwarzacza.
+
+Gdy coś nie działa
+   Brak połączenia? Sprawdź IP i ADB. Unikaj sieci gościnnej. Potwierdź
+   komunikat na TV i w razie potrzeby uruchom instalator ponownie.
+   Brak zgodnej aplikacji? Sprawdź wersję Hik-Connect na Fire TV.
+   Brak kursora? Wróć do Home, otwórz Hik-Connect i naciśnij Menu.
+   Sprawdź Settings > Accessibility. Jeśli odmówiono zgody, uruchom
+   instalator ponownie. Gdy system blokuje aktywację, zgłoś model i wersję.
+   Po pisaniu naciśnij Menu lub Play/Pauza. Przy braku obrazu sprawdź
+   jedną kamerę. HikPilot nie zmienia ustawień rejestratora ani konta.
+
+Usuwanie
+   Powtórz kroki 1 i 3. Wybierz 2 i potwierdź urządzenie. Usunięty
+   zostanie tylko HikPilot. Wyłącz debugowanie ADB także po błędzie.
+
+Dokumentacja
+   https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device
+   https://developer.android.com/tools/releases/platform-tools
